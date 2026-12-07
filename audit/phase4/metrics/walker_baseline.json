@@ -1,0 +1,1037 @@
+[
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.03713094642582348,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.11139283927747043
+    ],
+    "mean_return": 10.041933596624713,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.03713094642582348,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 57.6,
+    "failure_modes": {
+      "insufficient_speed": 1,
+      "fallen": 9
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.019835008281660793,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.774467176973742,
+    "score_ci95_bootstrap": [
+      0.7614606186701979,
+      0.7889641602450217
+    ],
+    "mean_return": 160.15126766700183,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.774467176973742,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 7.9364170498612365,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 65.6,
+    "failure_modes": {
+      "fallen": 9,
+      "stationary": 1
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.019960342796507196,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.7118747899820955,
+    "score_ci95_bootstrap": [
+      0.6895666681760451,
+      0.7331934415937761
+    ],
+    "mean_return": 145.53473662054037,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.7118747899820955,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 3.0318671104321933,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 58.3,
+    "failure_modes": {
+      "fallen": 9,
+      "stationary": 1
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.01863635316131465,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.6371543506330816,
+    "score_ci95_bootstrap": [
+      0.6086662339085778,
+      0.6688564183941498
+    ],
+    "mean_return": 119.6961372418763,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.6371543506330816,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 1.8113402607891254,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 61.1,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.02022939742883102,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.8,
+    "success_ci95_wilson": [
+      0.49016247153664183,
+      0.9433178485456247
+    ],
+    "mean_score": 0.5042753696020076,
+    "score_ci95_bootstrap": [
+      0.4350951538451326,
+      0.5515204727146676
+    ],
+    "mean_return": 80.51384837989856,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.5042753696020076,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "insufficient_speed": 2
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.1158606671582727,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 54.6,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.026531978753099417,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.8,
+    "success_ci95_wilson": [
+      0.49016247153664183,
+      0.9433178485456247
+    ],
+    "mean_score": 0.4969013888598134,
+    "score_ci95_bootstrap": [
+      0.4394094826383987,
+      0.5474140317297581
+    ],
+    "mean_return": 73.51477414021369,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.4969013888598134,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "insufficient_speed": 2
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.40523575242567106,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 37.3,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.06530848915934814,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.6810172812670279,
+    "score_ci95_bootstrap": [
+      0.6669095504737619,
+      0.6948498599811516
+    ],
+    "mean_return": 140.38915688046538,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.6810172812670279,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 1.1517162887369112,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 44.9,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.10210389369069403,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.8,
+    "success_ci95_wilson": [
+      0.49016247153664183,
+      0.9433178485456247
+    ],
+    "mean_score": 0.5445257754709447,
+    "score_ci95_bootstrap": [
+      0.4810225452126242,
+      0.595314738451564
+    ],
+    "mean_return": 91.80901870246205,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.5445257754709447,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "insufficient_speed": 2
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.5936375183323028,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 40.6,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.10716109491979284,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.5,
+    "success_ci95_wilson": [
+      0.236593090512564,
+      0.7634069094874361
+    ],
+    "mean_score": 0.47429540575250445,
+    "score_ci95_bootstrap": [
+      0.4362374576002321,
+      0.5056839767769481
+    ],
+    "mean_return": 67.34969209744006,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.47429540575250445,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "insufficient_speed": 5
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.19425547817311398,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 33.6,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.14651946401020333,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.1,
+    "success_ci95_wilson": [
+      0.017876213095072896,
+      0.4041500267952385
+    ],
+    "mean_score": 0.3986742594935056,
+    "score_ci95_bootstrap": [
+      0.3567493691152149,
+      0.4298790890440251
+    ],
+    "mean_return": 47.03033415618712,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.3986742594935056,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "insufficient_speed": 9
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": 0.0,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 1.0,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.8255346640804081,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 39.9,
+    "failure_modes": {
+      "fallen": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_stand_baseline",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -0.19243091855396513,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "stationary": 10
+    }
+  },
+  {
+    "env_id": "WalkerEnv",
+    "policy_name": "walker_gait_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.24994086023619508,
+    "score_ci95_bootstrap": [
+      0.2089247301083318,
+      0.2934858625793132
+    ],
+    "mean_return": 22.822250413877292,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.24994086023619508,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "insufficient_speed": 10
+    }
+  }
+]
