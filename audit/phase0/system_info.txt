@@ -1,0 +1,6 @@
+Darwin Tabishs-MacBook-Neo.local 27.3.0 Darwin Kernel Version 27.3.0: Tue Nov 17 19:12:49 PST 2026; root:xnu-13432.61.2~18/RELEASE_ARM64_T8140 arm64
+ProductName:		macOS
+ProductVersion:		27.3
+BuildVersion:		26C5056a
+Python 3.11.18
+uv 0.13.10 (Homebrew 2026-11-24 aarch64-apple-darwin)

@@ -1,0 +1,2 @@
+git init -b main
+# Phase 0: architecture design only (no implementation or tests)
