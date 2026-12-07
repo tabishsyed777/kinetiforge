@@ -1,0 +1,25 @@
+# Phase 7 Curriculum PPO Training Configuration
+seed: 42
+device: null # auto: cuda -> mps -> cpu
+total_timesteps: 4096
+difficulty_schedule: [1, 2, 3, 4, 5]
+eval_seeds: [0, 1, 2, 3, 4]
+eval_difficulties: [1, 2, 3, 4, 5]
+
+ppo:
+  hidden_sizes: [128, 128]
+  lr: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
+  vf_coef: 0.5
+  ent_coef: 0.005
+  max_grad_norm: 0.5
+  update_epochs: 6
+  minibatch_size: 64
+  rollout_steps: 512
+  action_smoothness_coef: 0.01
+
+wandb:
+  project: kinetiforge
+  mode: offline

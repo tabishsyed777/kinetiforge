@@ -1,0 +1,4517 @@
+{
+  "config": {
+    "seed": 42,
+    "device": null,
+    "total_timesteps": 4096,
+    "difficulty_schedule": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "eval_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_difficulties": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ppo": {
+      "hidden_sizes": [
+        128,
+        128
+      ],
+      "lr": 0.0003,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_eps": 0.2,
+      "vf_coef": 0.5,
+      "ent_coef": 0.005,
+      "max_grad_norm": 0.5,
+      "update_epochs": 6,
+      "minibatch_size": 64,
+      "rollout_steps": 512,
+      "action_smoothness_coef": 0.01
+    },
+    "wandb": {
+      "project": "kinetiforge",
+      "mode": "offline"
+    }
+  },
+  "device_capabilities": {
+    "cuda_available": false,
+    "mps_available": true,
+    "selected_device": "mps"
+  },
+  "comparisons": [
+    {
+      "env_id": "ArmPickPlaceEnv",
+      "split": "test",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.23966441203830766,
+      "after_mean_score": 0.2344050373863888,
+      "delta_mean_score": -0.005259374651918863,
+      "before_mean_return": -125.63068849836017,
+      "after_mean_return": -123.23431174421975,
+      "delta_mean_return": 2.3963767541404195,
+      "status": "worse"
+    },
+    {
+      "env_id": "ArmPickPlaceEnv",
+      "split": "ood",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.2612473014735778,
+      "after_mean_score": 0.2580400830587823,
+      "delta_mean_score": -0.0032072184147954874,
+      "before_mean_return": -120.30940228894038,
+      "after_mean_return": -117.74516501867944,
+      "delta_mean_return": 2.564237270260932,
+      "status": "worse"
+    },
+    {
+      "env_id": "PegInsertEnv",
+      "split": "test",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.06496151412347334,
+      "after_mean_score": 0.06543250747213405,
+      "delta_mean_score": 0.0004709933486607143,
+      "before_mean_return": -203.60641466001067,
+      "after_mean_return": -203.42388749663675,
+      "delta_mean_return": 0.18252716337391917,
+      "status": "improved"
+    },
+    {
+      "env_id": "PegInsertEnv",
+      "split": "ood",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.0728747071037149,
+      "after_mean_score": 0.07004527789440504,
+      "delta_mean_score": -0.0028294292093098555,
+      "before_mean_return": -197.70382431400566,
+      "after_mean_return": -198.4204818821026,
+      "delta_mean_return": -0.7166575680969345,
+      "status": "worse"
+    },
+    {
+      "env_id": "WalkerEnv",
+      "split": "test",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.0,
+      "after_mean_score": 0.0,
+      "delta_mean_score": 0.0,
+      "before_mean_return": -0.0007646008086373699,
+      "after_mean_return": 1.3512063934528311,
+      "delta_mean_return": 1.3519709942614684,
+      "status": "unchanged"
+    },
+    {
+      "env_id": "WalkerEnv",
+      "split": "ood",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.0,
+      "after_mean_score": 0.0,
+      "delta_mean_score": 0.0,
+      "before_mean_return": -0.0010571365235418288,
+      "after_mean_return": -0.2872392024252398,
+      "delta_mean_return": -0.286182065901698,
+      "status": "unchanged"
+    },
+    {
+      "env_id": "QuadHoverEnv",
+      "split": "test",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.0,
+      "after_mean_score": 0.0,
+      "delta_mean_score": 0.0,
+      "before_mean_return": -68.344215634369,
+      "after_mean_return": -8.0138981067593,
+      "delta_mean_return": 60.330317527609694,
+      "status": "unchanged"
+    },
+    {
+      "env_id": "QuadHoverEnv",
+      "split": "ood",
+      "before_success_rate": 0.0,
+      "after_success_rate": 0.0,
+      "delta_success_rate": 0.0,
+      "before_mean_score": 0.0,
+      "after_mean_score": 0.0,
+      "delta_mean_score": 0.0,
+      "before_mean_return": -48.87939301476665,
+      "after_mean_return": -11.626309509690557,
+      "delta_mean_return": 37.25308350507609,
+      "status": "unchanged"
+    }
+  ],
+  "per_env": {
+    "ArmPickPlaceEnv": {
+      "env_id": "ArmPickPlaceEnv",
+      "device_capabilities": {
+        "cuda_available": false,
+        "mps_available": true,
+        "selected_device": "mps"
+      },
+      "before_checkpoint": "audit/phase7/checkpoints/ArmPickPlaceEnv/before.pt",
+      "after_checkpoint": "audit/phase7/checkpoints/ArmPickPlaceEnv/after.pt",
+      "train_updates": 8,
+      "comparisons": [
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "split": "test",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.23966441203830766,
+          "after_mean_score": 0.2344050373863888,
+          "delta_mean_score": -0.005259374651918863,
+          "before_mean_return": -125.63068849836017,
+          "after_mean_return": -123.23431174421975,
+          "delta_mean_return": 2.3963767541404195,
+          "status": "worse"
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "split": "ood",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.2612473014735778,
+          "after_mean_score": 0.2580400830587823,
+          "delta_mean_score": -0.0032072184147954874,
+          "before_mean_return": -120.30940228894038,
+          "after_mean_return": -117.74516501867944,
+          "delta_mean_return": 2.564237270260932,
+          "status": "worse"
+        }
+      ],
+      "before_summaries": [
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2904625286104343,
+          "score_ci95_bootstrap": [
+            0.2618967513784781,
+            0.3091662184189864
+          ],
+          "mean_return": -108.62324143130643,
+          "do_nothing_score": 0.2904625286104343,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2904625286104343,
+          "score_ci95_bootstrap": [
+            0.2618967513784781,
+            0.3091662184189864
+          ],
+          "mean_return": -107.82024175465031,
+          "do_nothing_score": 0.2904625286104343,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2652881551984516,
+          "score_ci95_bootstrap": [
+            0.24265886143807722,
+            0.28895198747412076
+          ],
+          "mean_return": -119.01626418019964,
+          "do_nothing_score": 0.2652881551984516,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2652881551984516,
+          "score_ci95_bootstrap": [
+            0.24265886143807722,
+            0.28895198747412076
+          ],
+          "mean_return": -118.45349773884573,
+          "do_nothing_score": 0.2652881551984516,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22628022017006236,
+          "score_ci95_bootstrap": [
+            0.19496719748561814,
+            0.2680914245493919
+          ],
+          "mean_return": -129.15078839126159,
+          "do_nothing_score": 0.22628022017006236,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22628022017006236,
+          "score_ci95_bootstrap": [
+            0.19496719748561814,
+            0.2680914245493919
+          ],
+          "mean_return": -128.536242506854,
+          "do_nothing_score": 0.22628022017006236,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.21552706452279277,
+          "score_ci95_bootstrap": [
+            0.1697493058098932,
+            0.25692381911537754
+          ],
+          "mean_return": -135.05781713428058,
+          "do_nothing_score": 0.21552706452279277,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.21552706452279277,
+          "score_ci95_bootstrap": [
+            0.1697493058098932,
+            0.25692381911537754
+          ],
+          "mean_return": -134.6693503820462,
+          "do_nothing_score": 0.21552706452279277,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.20076409168979725,
+          "score_ci95_bootstrap": [
+            0.14098013214702737,
+            0.27496763936415186
+          ],
+          "mean_return": -139.50039105609858,
+          "do_nothing_score": 0.20076409168979725,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.20076409168979725,
+          "score_ci95_bootstrap": [
+            0.14098013214702737,
+            0.27496763936415186
+          ],
+          "mean_return": -138.67411010940458,
+          "do_nothing_score": 0.20076409168979725,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2885012567622325,
+          "score_ci95_bootstrap": [
+            0.2825586243461047,
+            0.294126252011376
+          ],
+          "mean_return": -112.33721354909206,
+          "do_nothing_score": 0.2885012567622325,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2885012567622325,
+          "score_ci95_bootstrap": [
+            0.2825586243461047,
+            0.294126252011376
+          ],
+          "mean_return": -111.65814635047393,
+          "do_nothing_score": 0.2885012567622325,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.26802695102653906,
+          "score_ci95_bootstrap": [
+            0.2459646346809309,
+            0.2956019231126256
+          ],
+          "mean_return": -117.17909346578965,
+          "do_nothing_score": 0.26802695102653906,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.26802695102653834,
+          "score_ci95_bootstrap": [
+            0.24596463468093052,
+            0.2956019231126256
+          ],
+          "mean_return": -116.37683162994506,
+          "do_nothing_score": 0.26802695102653906,
+          "delta_over_do_nothing": -7.216449660063518e-16,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.3011541304340296,
+          "score_ci95_bootstrap": [
+            0.2837621574799514,
+            0.31383091826291915
+          ],
+          "mean_return": -111.03824371503637,
+          "do_nothing_score": 0.3011541304340296,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.3011541304340296,
+          "score_ci95_bootstrap": [
+            0.2837621574799514,
+            0.31383091826291915
+          ],
+          "mean_return": -110.50829276165548,
+          "do_nothing_score": 0.3011541304340296,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22783637324887182,
+          "score_ci95_bootstrap": [
+            0.19346727504453398,
+            0.2668034602758828
+          ],
+          "mean_return": -131.28331987368077,
+          "do_nothing_score": 0.22783637324887182,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22783637324887182,
+          "score_ci95_bootstrap": [
+            0.19346727504453398,
+            0.2668034602758828
+          ],
+          "mean_return": -130.78733797320234,
+          "do_nothing_score": 0.22783637324887182,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22071779589621662,
+          "score_ci95_bootstrap": [
+            0.15647191174955097,
+            0.26025301814467705
+          ],
+          "mean_return": -132.93412014714895,
+          "do_nothing_score": 0.22071779589621662,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22071779589621662,
+          "score_ci95_bootstrap": [
+            0.15647191174955097,
+            0.26025301814467705
+          ],
+          "mean_return": -132.21640272942506,
+          "do_nothing_score": 0.22071779589621662,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        }
+      ],
+      "after_summaries": [
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2904625286104343,
+          "score_ci95_bootstrap": [
+            0.2618967513784781,
+            0.3091662184189864
+          ],
+          "mean_return": -108.62324143130643,
+          "do_nothing_score": 0.2904625286104343,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.29050836046472883,
+          "score_ci95_bootstrap": [
+            0.26194029164005794,
+            0.30921205027328097
+          ],
+          "mean_return": -107.89047516699937,
+          "do_nothing_score": 0.2904625286104343,
+          "delta_over_do_nothing": 4.583185429452019e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2652881551984516,
+          "score_ci95_bootstrap": [
+            0.24265886143807722,
+            0.28895198747412076
+          ],
+          "mean_return": -119.01626418019964,
+          "do_nothing_score": 0.2652881551984516,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2545368001196644,
+          "score_ci95_bootstrap": [
+            0.2242398216232308,
+            0.2858843455170692
+          ],
+          "mean_return": -118.31648970989072,
+          "do_nothing_score": 0.2652881551984516,
+          "delta_over_do_nothing": -0.010751355078787217,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22628022017006236,
+          "score_ci95_bootstrap": [
+            0.19496719748561814,
+            0.2680914245493919
+          ],
+          "mean_return": -129.15078839126159,
+          "do_nothing_score": 0.22628022017006236,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22490548920904013,
+          "score_ci95_bootstrap": [
+            0.19431420027913257,
+            0.2667166935883697
+          ],
+          "mean_return": -129.1305986626923,
+          "do_nothing_score": 0.22628022017006236,
+          "delta_over_do_nothing": -0.0013747309610222247,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.21552706452279277,
+          "score_ci95_bootstrap": [
+            0.1697493058098932,
+            0.25692381911537754
+          ],
+          "mean_return": -135.05781713428058,
+          "do_nothing_score": 0.21552706452279277,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.21175008597603737,
+          "score_ci95_bootstrap": [
+            0.16122370724855536,
+            0.25643288512655904
+          ],
+          "mean_return": -131.3981166405231,
+          "do_nothing_score": 0.21552706452279277,
+          "delta_over_do_nothing": -0.003776978546755405,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.20076409168979725,
+          "score_ci95_bootstrap": [
+            0.14098013214702737,
+            0.27496763936415186
+          ],
+          "mean_return": -139.50039105609858,
+          "do_nothing_score": 0.20076409168979725,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.19032445116247326,
+          "score_ci95_bootstrap": [
+            0.1371673956245662,
+            0.2506047908034971
+          ],
+          "mean_return": -129.4358785409932,
+          "do_nothing_score": 0.20076409168979725,
+          "delta_over_do_nothing": -0.01043964052732399,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2885012567622325,
+          "score_ci95_bootstrap": [
+            0.2825586243461047,
+            0.294126252011376
+          ],
+          "mean_return": -112.33721354909206,
+          "do_nothing_score": 0.2885012567622325,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2797829139161784,
+          "score_ci95_bootstrap": [
+            0.2605739605797079,
+            0.29367067437572947
+          ],
+          "mean_return": -110.78747927446935,
+          "do_nothing_score": 0.2885012567622325,
+          "delta_over_do_nothing": -0.008718342846054106,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.26802695102653906,
+          "score_ci95_bootstrap": [
+            0.2459646346809309,
+            0.2956019231126256
+          ],
+          "mean_return": -117.17909346578965,
+          "do_nothing_score": 0.26802695102653906,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.26718709969642396,
+          "score_ci95_bootstrap": [
+            0.2438860026388962,
+            0.2956019231126256
+          ],
+          "mean_return": -113.04875684296363,
+          "do_nothing_score": 0.26802695102653906,
+          "delta_over_do_nothing": -0.0008398513301151045,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.3011541304340296,
+          "score_ci95_bootstrap": [
+            0.2837621574799514,
+            0.31383091826291915
+          ],
+          "mean_return": -111.03824371503637,
+          "do_nothing_score": 0.3011541304340296,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2967086118520488,
+          "score_ci95_bootstrap": [
+            0.28117981536989195,
+            0.3128374143166889
+          ],
+          "mean_return": -108.08236591134201,
+          "do_nothing_score": 0.3011541304340296,
+          "delta_over_do_nothing": -0.004445518581980834,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22783637324887182,
+          "score_ci95_bootstrap": [
+            0.19346727504453398,
+            0.2668034602758828
+          ],
+          "mean_return": -131.28331987368077,
+          "do_nothing_score": 0.22783637324887182,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.2259065292176424,
+          "score_ci95_bootstrap": [
+            0.19346727504333702,
+            0.2619032756491323
+          ],
+          "mean_return": -129.19995742895935,
+          "do_nothing_score": 0.22783637324887182,
+          "delta_over_do_nothing": -0.0019298440312294218,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22071779589621662,
+          "score_ci95_bootstrap": [
+            0.15647191174955097,
+            0.26025301814467705
+          ],
+          "mean_return": -132.93412014714895,
+          "do_nothing_score": 0.22071779589621662,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        },
+        {
+          "env_id": "ArmPickPlaceEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.22061526061161815,
+          "score_ci95_bootstrap": [
+            0.15372343653962,
+            0.26025301814336466
+          ],
+          "mean_return": -127.60726563566284,
+          "do_nothing_score": 0.22071779589621662,
+          "delta_over_do_nothing": -0.00010253528459847061,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "goal_not_reached": 5
+          }
+        }
+      ]
+    },
+    "PegInsertEnv": {
+      "env_id": "PegInsertEnv",
+      "device_capabilities": {
+        "cuda_available": false,
+        "mps_available": true,
+        "selected_device": "mps"
+      },
+      "before_checkpoint": "audit/phase7/checkpoints/PegInsertEnv/before.pt",
+      "after_checkpoint": "audit/phase7/checkpoints/PegInsertEnv/after.pt",
+      "train_updates": 8,
+      "comparisons": [
+        {
+          "env_id": "PegInsertEnv",
+          "split": "test",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.06496151412347334,
+          "after_mean_score": 0.06543250747213405,
+          "delta_mean_score": 0.0004709933486607143,
+          "before_mean_return": -203.60641466001067,
+          "after_mean_return": -203.42388749663675,
+          "delta_mean_return": 0.18252716337391917,
+          "status": "improved"
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "split": "ood",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.0728747071037149,
+          "after_mean_score": 0.07004527789440504,
+          "delta_mean_score": -0.0028294292093098555,
+          "before_mean_return": -197.70382431400566,
+          "after_mean_return": -198.4204818821026,
+          "delta_mean_return": -0.7166575680969345,
+          "status": "worse"
+        }
+      ],
+      "before_summaries": [
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05064024394693928,
+          "score_ci95_bootstrap": [
+            0.02769632864854498,
+            0.07909156448924534
+          ],
+          "mean_return": -214.22734902473638,
+          "do_nothing_score": 0.05064024394693928,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05057254297481963,
+          "score_ci95_bootstrap": [
+            0.027698331801697174,
+            0.07893694123306058
+          ],
+          "mean_return": -214.25390479348707,
+          "do_nothing_score": 0.05064024394693928,
+          "delta_over_do_nothing": -6.77009721196456e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.059195208623758974,
+          "score_ci95_bootstrap": [
+            0.027217611604688118,
+            0.10279363916299891
+          ],
+          "mean_return": -207.88617679561725,
+          "do_nothing_score": 0.059195208623758974,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05925529560660869,
+          "score_ci95_bootstrap": [
+            0.027194836871811262,
+            0.10316404478111972
+          ],
+          "mean_return": -207.87004611100093,
+          "do_nothing_score": 0.059195208623758974,
+          "delta_over_do_nothing": 6.008698284971914e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.08296313041791986,
+          "score_ci95_bootstrap": [
+            0.07194666775979587,
+            0.09140477787250682
+          ],
+          "mean_return": -190.10936438386358,
+          "do_nothing_score": 0.08296313041791986,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.08275805463971544,
+          "score_ci95_bootstrap": [
+            0.07197413597758266,
+            0.09100670002890034
+          ],
+          "mean_return": -190.1914230182712,
+          "do_nothing_score": 0.08296313041791986,
+          "delta_over_do_nothing": -0.00020507577820441658,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05916404857801525,
+          "score_ci95_bootstrap": [
+            0.031410736899003165,
+            0.09279535623913993
+          ],
+          "mean_return": -207.71032656154526,
+          "do_nothing_score": 0.05916404857801525,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05919130978119269,
+          "score_ci95_bootstrap": [
+            0.03142457867652237,
+            0.0929157646796661
+          ],
+          "mean_return": -207.69814044137502,
+          "do_nothing_score": 0.05916404857801525,
+          "delta_over_do_nothing": 2.7261203177440796e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07314358207773479,
+          "score_ci95_bootstrap": [
+            0.06570966862027466,
+            0.08065338295760012
+          ],
+          "mean_return": -197.97324409128208,
+          "do_nothing_score": 0.07314358207773479,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07303036761503023,
+          "score_ci95_bootstrap": [
+            0.06579267067821373,
+            0.08043856874514835
+          ],
+          "mean_return": -198.0185589359193,
+          "do_nothing_score": 0.07314358207773479,
+          "delta_over_do_nothing": -0.0001132144627045556,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.06373807098213546,
+          "score_ci95_bootstrap": [
+            0.02508468729883386,
+            0.10450005767859265
+          ],
+          "mean_return": -204.1504493931994,
+          "do_nothing_score": 0.06373807098213546,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.06380172058758408,
+          "score_ci95_bootstrap": [
+            0.02506649958774194,
+            0.10467296500184199
+          ],
+          "mean_return": -204.1286859046773,
+          "do_nothing_score": 0.06373807098213546,
+          "delta_over_do_nothing": 6.364960544862075e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.08224403235969777,
+          "score_ci95_bootstrap": [
+            0.0599513839530326,
+            0.10492714611383866
+          ],
+          "mean_return": -190.80632787037226,
+          "do_nothing_score": 0.08224403235969777,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.08213543084242901,
+          "score_ci95_bootstrap": [
+            0.059833135432787954,
+            0.1046477679342877
+          ],
+          "mean_return": -190.8453305262478,
+          "do_nothing_score": 0.08224403235969777,
+          "delta_over_do_nothing": -0.00010860151726875544,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07073669006124242,
+          "score_ci95_bootstrap": [
+            0.046914756587858784,
+            0.0950356858962811
+          ],
+          "mean_return": -199.164098225048,
+          "do_nothing_score": 0.07073669006124242,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07080958704070703,
+          "score_ci95_bootstrap": [
+            0.04694598559051523,
+            0.09517470752506016
+          ],
+          "mean_return": -199.13284423959257,
+          "do_nothing_score": 0.07073669006124242,
+          "delta_over_do_nothing": 7.289697946460949e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.048866209157694226,
+          "score_ci95_bootstrap": [
+            0.042802328312488494,
+            0.05672014486793573
+          ],
+          "mean_return": -216.7862325356015,
+          "do_nothing_score": 0.048866209157694226,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.04883510164641238,
+          "score_ci95_bootstrap": [
+            0.04266827021051591,
+            0.056790289511329244
+          ],
+          "mean_return": -216.79617577663174,
+          "do_nothing_score": 0.048866209157694226,
+          "delta_over_do_nothing": -3.110751128184569e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.09872978466336799,
+          "score_ci95_bootstrap": [
+            0.06588254354182362,
+            0.12307268895982947
+          ],
+          "mean_return": -177.63887914291143,
+          "do_nothing_score": 0.09872978466336799,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.09879169540144199,
+          "score_ci95_bootstrap": [
+            0.06601966312449441,
+            0.12315742322235572
+          ],
+          "mean_return": -177.61608512287904,
+          "do_nothing_score": 0.09872978466336799,
+          "delta_over_do_nothing": 6.191073807400305e-05,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        }
+      ],
+      "after_summaries": [
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05064024394693928,
+          "score_ci95_bootstrap": [
+            0.02769632864854498,
+            0.07909156448924534
+          ],
+          "mean_return": -214.22734902473638,
+          "do_nothing_score": 0.05064024394693928,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.058053124454337614,
+          "score_ci95_bootstrap": [
+            0.03285755055103586,
+            0.10330186426933177
+          ],
+          "mean_return": -211.9803590623124,
+          "do_nothing_score": 0.05064024394693928,
+          "delta_over_do_nothing": 0.007412880507398335,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.059195208623758974,
+          "score_ci95_bootstrap": [
+            0.027217611604688118,
+            0.10279363916299891
+          ],
+          "mean_return": -207.88617679561725,
+          "do_nothing_score": 0.059195208623758974,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05666784410659385,
+          "score_ci95_bootstrap": [
+            0.03382497251070306,
+            0.09801010449062461
+          ],
+          "mean_return": -208.51637160801593,
+          "do_nothing_score": 0.059195208623758974,
+          "delta_over_do_nothing": -0.0025273645171651274,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.08296313041791986,
+          "score_ci95_bootstrap": [
+            0.07194666775979587,
+            0.09140477787250682
+          ],
+          "mean_return": -190.10936438386358,
+          "do_nothing_score": 0.08296313041791986,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07314199426069427,
+          "score_ci95_bootstrap": [
+            0.06391684978538571,
+            0.08222936272225785
+          ],
+          "mean_return": -193.67127669393375,
+          "do_nothing_score": 0.08296313041791986,
+          "delta_over_do_nothing": -0.009821136157225588,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.05916404857801525,
+          "score_ci95_bootstrap": [
+            0.031410736899003165,
+            0.09279535623913993
+          ],
+          "mean_return": -207.71032656154526,
+          "do_nothing_score": 0.05916404857801525,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07231460617112126,
+          "score_ci95_bootstrap": [
+            0.02902393739391719,
+            0.12327458021393989
+          ],
+          "mean_return": -202.7244747594155,
+          "do_nothing_score": 0.05916404857801525,
+          "delta_over_do_nothing": 0.013150557593106009,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07314358207773479,
+          "score_ci95_bootstrap": [
+            0.06570966862027466,
+            0.08065338295760012
+          ],
+          "mean_return": -197.97324409128208,
+          "do_nothing_score": 0.07314358207773479,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.06698496836792328,
+          "score_ci95_bootstrap": [
+            0.05837097263278714,
+            0.07775224365665752
+          ],
+          "mean_return": -200.22695535950618,
+          "do_nothing_score": 0.07314358207773479,
+          "delta_over_do_nothing": -0.0061586137098115085,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.06373807098213546,
+          "score_ci95_bootstrap": [
+            0.02508468729883386,
+            0.10450005767859265
+          ],
+          "mean_return": -204.1504493931994,
+          "do_nothing_score": 0.06373807098213546,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.055957568896819035,
+          "score_ci95_bootstrap": [
+            0.027096655455772424,
+            0.08929443038675144
+          ],
+          "mean_return": -206.6622054697579,
+          "do_nothing_score": 0.06373807098213546,
+          "delta_over_do_nothing": -0.007780502085316429,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.08224403235969777,
+          "score_ci95_bootstrap": [
+            0.0599513839530326,
+            0.10492714611383866
+          ],
+          "mean_return": -190.80632787037226,
+          "do_nothing_score": 0.08224403235969777,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.06831285652727612,
+          "score_ci95_bootstrap": [
+            0.04323348127824607,
+            0.09523434371107743
+          ],
+          "mean_return": -196.1549078050818,
+          "do_nothing_score": 0.08224403235969777,
+          "delta_over_do_nothing": -0.01393117583242165,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07073669006124242,
+          "score_ci95_bootstrap": [
+            0.046914756587858784,
+            0.0950356858962811
+          ],
+          "mean_return": -199.164098225048,
+          "do_nothing_score": 0.07073669006124242,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.07965733206918027,
+          "score_ci95_bootstrap": [
+            0.048459848158885224,
+            0.11480853760021723
+          ],
+          "mean_return": -195.48677459237214,
+          "do_nothing_score": 0.07073669006124242,
+          "delta_over_do_nothing": 0.008920642007937851,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.048866209157694226,
+          "score_ci95_bootstrap": [
+            0.042802328312488494,
+            0.05672014486793573
+          ],
+          "mean_return": -216.7862325356015,
+          "do_nothing_score": 0.048866209157694226,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.04798874720812457,
+          "score_ci95_bootstrap": [
+            0.03236126165145094,
+            0.06337038796061485
+          ],
+          "mean_return": -217.0442339047748,
+          "do_nothing_score": 0.048866209157694226,
+          "delta_over_do_nothing": -0.0008774619495696551,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.09872978466336799,
+          "score_ci95_bootstrap": [
+            0.06588254354182362,
+            0.12307268895982947
+          ],
+          "mean_return": -177.63887914291143,
+          "do_nothing_score": 0.09872978466336799,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        },
+        {
+          "env_id": "PegInsertEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.09830988477062526,
+          "score_ci95_bootstrap": [
+            0.05625846396961328,
+            0.12538470675194255
+          ],
+          "mean_return": -176.75428763852636,
+          "do_nothing_score": 0.09872978466336799,
+          "delta_over_do_nothing": -0.0004198998927427283,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "missed_hole": 5
+          }
+        }
+      ]
+    },
+    "WalkerEnv": {
+      "env_id": "WalkerEnv",
+      "device_capabilities": {
+        "cuda_available": false,
+        "mps_available": true,
+        "selected_device": "mps"
+      },
+      "before_checkpoint": "audit/phase7/checkpoints/WalkerEnv/before.pt",
+      "after_checkpoint": "audit/phase7/checkpoints/WalkerEnv/after.pt",
+      "train_updates": 8,
+      "comparisons": [
+        {
+          "env_id": "WalkerEnv",
+          "split": "test",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.0,
+          "after_mean_score": 0.0,
+          "delta_mean_score": 0.0,
+          "before_mean_return": -0.0007646008086373699,
+          "after_mean_return": 1.3512063934528311,
+          "delta_mean_return": 1.3519709942614684,
+          "status": "unchanged"
+        },
+        {
+          "env_id": "WalkerEnv",
+          "split": "ood",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.0,
+          "after_mean_score": 0.0,
+          "delta_mean_score": 0.0,
+          "before_mean_return": -0.0010571365235418288,
+          "after_mean_return": -0.2872392024252398,
+          "delta_mean_return": -0.286182065901698,
+          "status": "unchanged"
+        }
+      ],
+      "before_summaries": [
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0007539362594544243,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0007730935956907084,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0007773470807179091,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0007877666876310912,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0007308604196927161,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.001009579708219193,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0009994421386099119,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.001069790798444103,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0010909538188486848,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.0011159161535872516,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        }
+      ],
+      "after_summaries": [
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 3.9506324530032857,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 83.6,
+          "failure_modes": {
+            "stationary": 1,
+            "fallen": 4
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.7017269348935512,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 94.8,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 1.9604787839805886,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 56.8,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.021715162328874753,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 57.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.16490895771560526,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 101.0,
+          "failure_modes": {
+            "fallen": 4,
+            "stationary": 1
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.04298001546160631,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 114.2,
+          "failure_modes": {
+            "fallen": 3,
+            "stationary": 2
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.2686370241701428,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 138.6,
+          "failure_modes": {
+            "fallen": 2,
+            "stationary": 3
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.38353160017936977,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 147.6,
+          "failure_modes": {
+            "stationary": 3,
+            "fallen": 2
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.34752117375104496,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 81.0,
+          "failure_modes": {
+            "fallen": 3,
+            "stationary": 2
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 0.0,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 1.0,
+          "failure_modes": {
+            "fallen": 5
+          }
+        },
+        {
+          "env_id": "WalkerEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -0.47948622948724784,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 1.0,
+          "mean_violations_per_ep": 114.6,
+          "failure_modes": {
+            "stationary": 2,
+            "fallen": 3
+          }
+        }
+      ]
+    },
+    "QuadHoverEnv": {
+      "env_id": "QuadHoverEnv",
+      "device_capabilities": {
+        "cuda_available": false,
+        "mps_available": true,
+        "selected_device": "mps"
+      },
+      "before_checkpoint": "audit/phase7/checkpoints/QuadHoverEnv/before.pt",
+      "after_checkpoint": "audit/phase7/checkpoints/QuadHoverEnv/after.pt",
+      "train_updates": 8,
+      "comparisons": [
+        {
+          "env_id": "QuadHoverEnv",
+          "split": "test",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.0,
+          "after_mean_score": 0.0,
+          "delta_mean_score": 0.0,
+          "before_mean_return": -68.344215634369,
+          "after_mean_return": -8.0138981067593,
+          "delta_mean_return": 60.330317527609694,
+          "status": "unchanged"
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "split": "ood",
+          "before_success_rate": 0.0,
+          "after_success_rate": 0.0,
+          "delta_success_rate": 0.0,
+          "before_mean_score": 0.0,
+          "after_mean_score": 0.0,
+          "delta_mean_score": 0.0,
+          "before_mean_return": -48.87939301476665,
+          "after_mean_return": -11.626309509690557,
+          "delta_mean_return": 37.25308350507609,
+          "status": "unchanged"
+        }
+      ],
+      "before_summaries": [
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -33.32264047161821,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -31.703511186427203,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -64.72994206272713,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -63.64265997868411,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -71.67277510279447,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -68.3702316088388,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.2,
+          "mean_violations_per_ep": 0.2,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -93.56698435966742,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -85.98716088875429,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.4,
+          "mean_violations_per_ep": 0.4,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -99.15102349811846,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -92.01751450914055,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -29.652599716879035,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -29.234639750804565,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -50.540133611207224,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -50.66930073526045,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -53.39641116949743,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -53.543295175628785,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -53.22925136514654,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -53.109371596680376,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -57.76267168252235,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_before",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -57.84035781545906,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        }
+      ],
+      "after_summaries": [
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -33.32264047161821,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": 5.383167865149164,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -64.72994206272713,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -8.502845343507742,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -71.67277510279447,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -10.578093112705425,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -93.56698435966742,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -12.998708908612363,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -99.15102349811846,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "test",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -13.373011034120129,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -29.652599716879035,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 1,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -3.5129711568443156,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -50.540133611207224,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 2,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -11.465526532796265,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -53.39641116949743,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 3,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -13.921120744169812,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -53.22925136514654,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 4,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -13.49216212351837,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "do_nothing",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -57.76267168252235,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        },
+        {
+          "env_id": "QuadHoverEnv",
+          "policy_name": "ppo_after",
+          "uses_privileged_state": false,
+          "split": "ood",
+          "difficulty": 5,
+          "n_episodes": 5,
+          "success_rate": 0.0,
+          "success_ci95_wilson": [
+            0.0,
+            0.43448246478317476
+          ],
+          "mean_score": 0.0,
+          "score_ci95_bootstrap": [
+            0.0,
+            0.0
+          ],
+          "mean_return": -15.739766991124025,
+          "do_nothing_score": 0.0,
+          "delta_over_do_nothing": 0.0,
+          "safety_violation_rate": 0.0,
+          "mean_violations_per_ep": 0.0,
+          "failure_modes": {
+            "crashed": 5
+          }
+        }
+      ]
+    }
+  }
+}
