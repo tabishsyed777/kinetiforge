@@ -53,7 +53,9 @@ class WalkerGenerator:
             foot_friction = max(foot_friction, 0.55)
         noise_std = float(rng.uniform(*spec.noise_std_range))
 
-        target_vel = float(0.65 + 0.12 * (difficulty - 1))
+        target_vel = float(rng.uniform(0.55, 0.78) + 0.12 * (difficulty - 1))
+        hip_jit = float(rng.uniform(-0.015, 0.015))
+        knee_jit = float(rng.uniform(-0.025, 0.025))
 
         # Flat terrain on difficulty 1; gentle uneven bumps from difficulty 2..5
         bumps: list[list[float]] = []
@@ -79,8 +81,14 @@ class WalkerGenerator:
                 "foot_friction": foot_friction,
             },
             initial_state={
-                # Slight symmetric knee/hip crouch so feet rest near z=0
-                "qpos": [0.0, 0.0, 0.0, 0.35, -0.70, 0.35, -0.70, 0.35, -0.70, 0.35, -0.70],
+                # Slight symmetric knee/hip crouch so feet rest near z=0 with seeded variation
+                "qpos": [
+                    0.0, 0.0, 0.0,
+                    0.35 + hip_jit, -0.70 + knee_jit,
+                    0.35 - hip_jit, -0.70 - knee_jit,
+                    0.35 + hip_jit, -0.70 + knee_jit,
+                    0.35 - hip_jit, -0.70 - knee_jit,
+                ],
                 "terrain_bumps": bumps,
             },
             goal_spec={

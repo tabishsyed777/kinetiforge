@@ -280,7 +280,17 @@ class BaseRobotEnv(gym.Env, ABC):
         return obs, reward, terminated, truncated, info
 
     def _validate_action(self, action: Any) -> NDArray[np.float64]:
-        arr = np.asarray(action, dtype=np.float64)
+        if isinstance(action, (list, tuple)) and any(isinstance(v, bool) for v in action):
+            raise ValueError("Action cannot contain boolean elements")
+        raw = np.asarray(action)
+        if np.issubdtype(raw.dtype, np.bool_):
+            raise ValueError("Action cannot have boolean dtype")
+        if raw.dtype == object and any(isinstance(v, bool) for v in raw.ravel()):
+            raise ValueError("Action cannot contain boolean elements")
+        try:
+            arr = np.asarray(action, dtype=np.float64)
+        except (TypeError, ValueError) as exc:
+            raise ValueError(f"Action could not be converted to float64: {exc}") from exc
         expected_shape = self.action_space.shape
         if expected_shape is None or arr.shape != expected_shape:
             raise ValueError(f"Expected action shape {expected_shape}, got {arr.shape}")

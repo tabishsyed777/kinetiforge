@@ -1,0 +1,172 @@
+cmd: PYTHONPATH=. /tmp/kf_qa_venv/bin/pytest audit/qa_tests -v --junitxml=audit/logs/sec2_4_junit.xml
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0
+Using --randomly-seed=1931872863
+rootdir: /Users/tabzz/.gemini/antigravity/scratch/kinetiforge
+configfile: pyproject.toml
+plugins: hypothesis-6.170.32, cov-7.1.0, platformdirs-4.14.9, randomly-5.1.0, anyio-4.16.0
+collected 33 items
+
+audit/qa_tests/test_sec3_determinism.py .F........                       [ 30%]
+audit/qa_tests/test_sec2_api_lifecycle.py ....FF.......FF.               [ 78%]
+audit/qa_tests/test_sec4_scorer_integrity.py ......F                     [100%]
+
+=================================== FAILURES ===================================
+_______ test_sec3_distinct_tasks_over_60_seeds_per_difficulty[WalkerEnv] _______
+
+env_name = 'WalkerEnv'
+
+    @pytest.mark.parametrize("env_name", ENV_NAMES)
+    def test_sec3_distinct_tasks_over_60_seeds_per_difficulty(env_name: str) -> None:
+        for diff in (1, 2, 3, 4, 5):
+            d: Difficulty = diff  # type: ignore[assignment]
+            env = make_env(env_name, difficulty=d, split=Split.TEST)
+            seen: set[str] = set()
+            try:
+                for s in range(60):
+                    env.reset(seed=s)
+                    t_json = json.dumps(public_task_view(env), sort_keys=True)
+                    seen.add(t_json)
+            finally:
+                env.close()
+>           assert len(seen) >= 58, f"{env_name} d={diff}: only {len(seen)}/60 distinct public tasks"
+E           AssertionError: WalkerEnv d=1: only 1/60 distinct public tasks
+E           assert 1 >= 58
+E            +  where 1 = len({'{"difficulty": 1, "env_id": "WalkerEnv", "public_goal": {"n_terrain_bumps": 0, "target_velocity": 0.65}, "split": "test"}'})
+
+audit/qa_tests/test_sec3_determinism.py:118: AssertionError
+_________ test_sec2_malformed_actions_and_budget_rule[ArmPickPlaceEnv] _________
+
+env_name = 'ArmPickPlaceEnv'
+
+    @pytest.mark.parametrize("env_name", ENV_NAMES)
+    def test_sec2_malformed_actions_and_budget_rule(env_name: str) -> None:
+        # 1. Clip mode: out-of-range and huge finite actions are clipped; NaN/Inf/bad-shape/bool/str rejected
+        env_clip = make_env(env_name, difficulty=1, action_mode="clip", max_steps=6)
+        try:
+            env_clip.reset(seed=0)
+            act_dim = env_clip.action_space.shape[0]  # type: ignore[index]
+    
+            _, _, _, _, _ = env_clip.step(np.full(act_dim, 1e9, dtype=np.float64))
+            st = env_clip.last_physics_state
+            assert st is not None and np.all(np.isfinite(st.qpos))
+    
+            for bad in (
+                np.full(act_dim, float("nan")),
+                np.full(act_dim, float("inf")),
+                np.zeros(act_dim + 1),
+                ["bad"] * act_dim,
+                [True] * act_dim,
+                np.array([True] * act_dim, dtype=bool),
+            ):
+>               with pytest.raises(ValueError):
+E               Failed: DID NOT RAISE ValueError
+
+audit/qa_tests/test_sec2_api_lifecycle.py:88: Failed
+__________ test_sec2_malformed_actions_and_budget_rule[QuadHoverEnv] ___________
+
+env_name = 'QuadHoverEnv'
+
+    @pytest.mark.parametrize("env_name", ENV_NAMES)
+    def test_sec2_malformed_actions_and_budget_rule(env_name: str) -> None:
+        # 1. Clip mode: out-of-range and huge finite actions are clipped; NaN/Inf/bad-shape/bool/str rejected
+        env_clip = make_env(env_name, difficulty=1, action_mode="clip", max_steps=6)
+        try:
+            env_clip.reset(seed=0)
+            act_dim = env_clip.action_space.shape[0]  # type: ignore[index]
+    
+            _, _, _, _, _ = env_clip.step(np.full(act_dim, 1e9, dtype=np.float64))
+            st = env_clip.last_physics_state
+            assert st is not None and np.all(np.isfinite(st.qpos))
+    
+            for bad in (
+                np.full(act_dim, float("nan")),
+                np.full(act_dim, float("inf")),
+                np.zeros(act_dim + 1),
+                ["bad"] * act_dim,
+                [True] * act_dim,
+                np.array([True] * act_dim, dtype=bool),
+            ):
+>               with pytest.raises(ValueError):
+E               Failed: DID NOT RAISE ValueError
+
+audit/qa_tests/test_sec2_api_lifecycle.py:88: Failed
+__________ test_sec2_malformed_actions_and_budget_rule[PegInsertEnv] ___________
+
+env_name = 'PegInsertEnv'
+
+    @pytest.mark.parametrize("env_name", ENV_NAMES)
+    def test_sec2_malformed_actions_and_budget_rule(env_name: str) -> None:
+        # 1. Clip mode: out-of-range and huge finite actions are clipped; NaN/Inf/bad-shape/bool/str rejected
+        env_clip = make_env(env_name, difficulty=1, action_mode="clip", max_steps=6)
+        try:
+            env_clip.reset(seed=0)
+            act_dim = env_clip.action_space.shape[0]  # type: ignore[index]
+    
+            _, _, _, _, _ = env_clip.step(np.full(act_dim, 1e9, dtype=np.float64))
+            st = env_clip.last_physics_state
+            assert st is not None and np.all(np.isfinite(st.qpos))
+    
+            for bad in (
+                np.full(act_dim, float("nan")),
+                np.full(act_dim, float("inf")),
+                np.zeros(act_dim + 1),
+                ["bad"] * act_dim,
+                [True] * act_dim,
+                np.array([True] * act_dim, dtype=bool),
+            ):
+>               with pytest.raises(ValueError):
+E               Failed: DID NOT RAISE ValueError
+
+audit/qa_tests/test_sec2_api_lifecycle.py:88: Failed
+____________ test_sec2_malformed_actions_and_budget_rule[WalkerEnv] ____________
+
+env_name = 'WalkerEnv'
+
+    @pytest.mark.parametrize("env_name", ENV_NAMES)
+    def test_sec2_malformed_actions_and_budget_rule(env_name: str) -> None:
+        # 1. Clip mode: out-of-range and huge finite actions are clipped; NaN/Inf/bad-shape/bool/str rejected
+        env_clip = make_env(env_name, difficulty=1, action_mode="clip", max_steps=6)
+        try:
+            env_clip.reset(seed=0)
+            act_dim = env_clip.action_space.shape[0]  # type: ignore[index]
+    
+            _, _, _, _, _ = env_clip.step(np.full(act_dim, 1e9, dtype=np.float64))
+            st = env_clip.last_physics_state
+            assert st is not None and np.all(np.isfinite(st.qpos))
+    
+            for bad in (
+                np.full(act_dim, float("nan")),
+                np.full(act_dim, float("inf")),
+                np.zeros(act_dim + 1),
+                ["bad"] * act_dim,
+                [True] * act_dim,
+                np.array([True] * act_dim, dtype=bool),
+            ):
+>               with pytest.raises(ValueError):
+E               Failed: DID NOT RAISE ValueError
+
+audit/qa_tests/test_sec2_api_lifecycle.py:88: Failed
+_______ test_sec4_nan_inf_and_bool_rejected_and_scorer_side_effect_free ________
+
+    def test_sec4_nan_inf_and_bool_rejected_and_scorer_side_effect_free() -> None:
+        # NaN / Inf / bool inputs to classify_peg_state & Scorer
+        for bad_val in (float("nan"), float("inf"), float("-inf")):
+            ok, _ = classify_peg_state(
+                depth=bad_val, radial_err=0.0, tilt_rad=0.0, speed=0.0,
+                max_contact_force=5.0, clearance=0.005, depth_threshold=0.048,
+                force_limit=75.0, excessive_force_steps=0,
+            )
+>           assert ok is False
+E           assert True is False
+
+audit/qa_tests/test_sec4_scorer_integrity.py:252: AssertionError
+- generated xml file: /Users/tabzz/.gemini/antigravity/scratch/kinetiforge/audit/logs/sec2_4_junit.xml -
+=========================== short test summary info ============================
+FAILED audit/qa_tests/test_sec3_determinism.py::test_sec3_distinct_tasks_over_60_seeds_per_difficulty[WalkerEnv]
+FAILED audit/qa_tests/test_sec2_api_lifecycle.py::test_sec2_malformed_actions_and_budget_rule[ArmPickPlaceEnv]
+FAILED audit/qa_tests/test_sec2_api_lifecycle.py::test_sec2_malformed_actions_and_budget_rule[QuadHoverEnv]
+FAILED audit/qa_tests/test_sec2_api_lifecycle.py::test_sec2_malformed_actions_and_budget_rule[PegInsertEnv]
+FAILED audit/qa_tests/test_sec2_api_lifecycle.py::test_sec2_malformed_actions_and_budget_rule[WalkerEnv]
+FAILED audit/qa_tests/test_sec4_scorer_integrity.py::test_sec4_nan_inf_and_bool_rejected_and_scorer_side_effect_free
+========================= 6 failed, 27 passed in 4.15s =========================

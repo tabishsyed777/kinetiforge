@@ -1,0 +1,32 @@
+[
+  {
+    "id": "QA-BUG-001",
+    "severity": "critical",
+    "module": "src/kinetiforge/envs/peg_insert.py",
+    "summary": "classify_peg_state accepted depth=+inf as success=True because float('inf') >= depth_threshold evaluated True.",
+    "how_found": "Section 4 NaN/Inf rejection test (test_sec4_nan_inf_and_bool_rejected_and_scorer_side_effect_free)",
+    "before_log": "audit/logs/sec2_4_qa_tests_before_fix.log",
+    "after_log": "audit/logs/sec2_4_qa_tests.log",
+    "fix": "Added math.isfinite() and bool guards on all numeric inputs in classify_peg_state, returning (False, 'invalid_non_finite')."
+  },
+  {
+    "id": "QA-BUG-002",
+    "severity": "high",
+    "module": "src/kinetiforge/core/env.py",
+    "summary": "BaseRobotEnv._validate_action silently coerced bool arrays and bool lists to 0.0/1.0 floats instead of rejecting bool-as-number inputs.",
+    "how_found": "Section 2 malformed action check (test_sec2_malformed_actions_and_budget_rule)",
+    "before_log": "audit/logs/sec2_4_qa_tests_before_fix.log",
+    "after_log": "audit/logs/sec2_4_qa_tests.log",
+    "fix": "Rejected bool list/tuple elements and numpy bool dtypes before float64 coercion."
+  },
+  {
+    "id": "QA-BUG-003",
+    "severity": "medium",
+    "module": "src/kinetiforge/envs/walker.py",
+    "summary": "WalkerGenerator generated identical public task specifications (target_velocity=0.65, 0 terrain bumps) across all 60 seeds at difficulty 1.",
+    "how_found": "Section 3 60-seed task diversity check (test_sec3_distinct_tasks_over_60_seeds_per_difficulty[WalkerEnv])",
+    "before_log": "audit/logs/sec2_4_qa_tests_before_fix.log",
+    "after_log": "audit/logs/sec2_4_qa_tests.log",
+    "fix": "Sampled target_velocity and initial joint crouch perturbation deterministically from isolated PCG64 RNG across all difficulties."
+  }
+]

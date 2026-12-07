@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from typing import Any, Literal
 
 import gymnasium as gym
@@ -41,6 +42,10 @@ def classify_peg_state(
     excessive_force_steps: int,
 ) -> tuple[bool, str | None]:
     """Classify terminal peg-in-hole state into success, wedged, jammed, excessive_force, or missed_hole."""
+    vals = (depth, radial_err, tilt_rad, speed, max_contact_force, clearance, depth_threshold, force_limit)
+    if any(isinstance(v, bool) or not math.isfinite(float(v)) for v in vals) or isinstance(excessive_force_steps, bool):
+        return False, "invalid_non_finite"
+
     inside_radial = radial_err <= (clearance + 0.0015)
 
     if excessive_force_steps > 0 or max_contact_force > force_limit:

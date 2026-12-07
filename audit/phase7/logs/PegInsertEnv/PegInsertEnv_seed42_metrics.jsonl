@@ -1,0 +1,8 @@
+{"difficulty": 1.0, "mean_ep_return": -200.65181184623918, "mean_ep_success": 0.0, "pg_loss": 0.018017441034317017, "step": 512.0, "total_steps": 512.0, "update": 1.0, "vf_loss": 92.0146484375}
+{"difficulty": 1.0, "mean_ep_return": -205.848809852296, "mean_ep_success": 0.0, "pg_loss": 2.739047050476074, "step": 1024.0, "total_steps": 1024.0, "update": 2.0, "vf_loss": 103.94541931152344}
+{"difficulty": 2.0, "mean_ep_return": -202.0774121543973, "mean_ep_success": 0.0, "pg_loss": 4.250429153442383, "step": 1536.0, "total_steps": 1536.0, "update": 3.0, "vf_loss": 72.8095703125}
+{"difficulty": 2.0, "mean_ep_return": -200.51536524299945, "mean_ep_success": 0.0, "pg_loss": 4.236841678619385, "step": 2048.0, "total_steps": 2048.0, "update": 4.0, "vf_loss": 56.32384490966797}
+{"difficulty": 3.0, "mean_ep_return": -202.1081065085619, "mean_ep_success": 0.0, "pg_loss": 0.4405122995376587, "step": 2560.0, "total_steps": 2560.0, "update": 5.0, "vf_loss": 70.98959350585938}
+{"difficulty": 4.0, "mean_ep_return": -208.44699815618873, "mean_ep_success": 0.0, "pg_loss": 0.8036978840827942, "step": 3072.0, "total_steps": 3072.0, "update": 6.0, "vf_loss": 71.70389556884766}
+{"difficulty": 4.0, "mean_ep_return": -212.46429575716826, "mean_ep_success": 0.0, "pg_loss": 0.46916666626930237, "step": 3584.0, "total_steps": 3584.0, "update": 7.0, "vf_loss": 42.13319396972656}
+{"difficulty": 5.0, "mean_ep_return": -215.43335675604175, "mean_ep_success": 0.0, "pg_loss": 0.3754228949546814, "step": 4096.0, "total_steps": 4096.0, "update": 8.0, "vf_loss": 41.384796142578125}

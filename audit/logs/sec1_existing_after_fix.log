@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0
+Using --randomly-seed=1852098539
+rootdir: /Users/tabzz/.gemini/antigravity/scratch/kinetiforge
+configfile: pyproject.toml
+plugins: hypothesis-6.170.32, cov-7.1.0, platformdirs-4.14.9, randomly-5.1.0, anyio-4.16.0
+collected 66 items
+
+tests/rl/test_phase8_ablations_audit.py ...                              [  4%]
+tests/validation/test_mutation_killers.py ..                             [  7%]
+tests/rl/test_phase6_baselines.py ...                                    [ 12%]
+tests/envs/test_peg_insert.py .......                                    [ 22%]
+tests/physics/test_analytic_physics.py .....                             [ 30%]
+tests/envs/test_arm_pick_place.py ................                       [ 54%]
+tests/core/test_core_framework.py .....                                  [ 62%]
+tests/envs/test_walker.py ........                                       [ 74%]
+tests/validation/test_fa_fr_and_broken_variants.py .......               [ 84%]
+tests/envs/test_quad_hover.py ........                                   [ 96%]
+tests/rl/test_phase7_training.py ..                                      [100%]
+
+- generated xml file: /Users/tabzz/.gemini/antigravity/scratch/kinetiforge/audit/logs/sec1_existing_after_fix_junit.xml -
+============================= 66 passed in 17.35s ==============================

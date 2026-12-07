@@ -1,0 +1,27 @@
+cmd: /tmp/kf_qa_venv/bin/pytest tests --junitxml=audit/logs/sec1_existing_junit.xml --cov=kinetiforge --cov-report=xml:audit/logs/sec1_existing_cov.xml
+============================= test session starts ==============================
+platform darwin -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0
+Using --randomly-seed=2821083570
+rootdir: /Users/tabzz/.gemini/antigravity/scratch/kinetiforge
+configfile: pyproject.toml
+plugins: hypothesis-6.170.32, cov-7.1.0, platformdirs-4.14.9, randomly-5.1.0, anyio-4.16.0
+collected 66 items
+
+tests/envs/test_peg_insert.py .......                                    [ 10%]
+tests/rl/test_phase7_training.py ..                                      [ 13%]
+tests/envs/test_arm_pick_place.py ................                       [ 37%]
+tests/core/test_core_framework.py .....                                  [ 45%]
+tests/envs/test_walker.py ........                                       [ 57%]
+tests/physics/test_analytic_physics.py .....                             [ 65%]
+tests/validation/test_fa_fr_and_broken_variants.py .......               [ 75%]
+tests/envs/test_quad_hover.py ........                                   [ 87%]
+tests/rl/test_phase8_ablations_audit.py ...                              [ 92%]
+tests/validation/test_mutation_killers.py ..                             [ 95%]
+tests/rl/test_phase6_baselines.py ...                                    [100%]
+
+- generated xml file: /Users/tabzz/.gemini/antigravity/scratch/kinetiforge/audit/logs/sec1_existing_junit.xml -
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.11.18-final-0 _______________
+
+Coverage XML written to file audit/logs/sec1_existing_cov.xml
+============================= 66 passed in 32.71s ==============================

@@ -1,0 +1,11 @@
+{
+  "status": "NOT RUN",
+  "reason": "No independent second-model mutant JSON files found in audit/mutants_independent/",
+  "command": "/tmp/kf_qa_venv/bin/python audit/eval_independent_mutants.py",
+  "expected_files": [
+    "audit/mutants_independent/ArmPickPlaceEnv.json",
+    "audit/mutants_independent/PegInsertEnv.json",
+    "audit/mutants_independent/WalkerEnv.json",
+    "audit/mutants_independent/QuadHoverEnv.json"
+  ]
+}
