@@ -1,0 +1,774 @@
+[
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -44.95728769343155,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -14.601735107631786,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 12.1,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.7910638928505336,
+    "score_ci95_bootstrap": [
+      0.7561189549454157,
+      0.8345527752911442
+    ],
+    "mean_return": 191.6207442791321,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.7910638928505336,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -73.6395319452436,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -25.296710866013786,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 11.6,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.7872489979303732,
+    "score_ci95_bootstrap": [
+      0.7669931568790394,
+      0.8074163416122229
+    ],
+    "mean_return": 92.76741328318846,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.7872489979303732,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -83.1619587342445,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -33.635422008715906,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 12.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.7080553669100492,
+    "score_ci95_bootstrap": [
+      0.6815031040993129,
+      0.7346174052669078
+    ],
+    "mean_return": 44.53297771785064,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.7080553669100492,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -85.90561129758095,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -35.81636217817085,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 11.8,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.8,
+    "success_ci95_wilson": [
+      0.49016247153664183,
+      0.9433178485456247
+    ],
+    "mean_score": 0.5667127666776216,
+    "score_ci95_bootstrap": [
+      0.5238262562295798,
+      0.6115100419813999
+    ],
+    "mean_return": -147.24985810389407,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.5667127666776216,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "waypoint_missed": 2
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -90.93747738013025,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -37.49875243340229,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 11.7,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "train",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.1,
+    "success_ci95_wilson": [
+      0.017876213095072896,
+      0.4041500267952385
+    ],
+    "mean_score": 0.4298822500930292,
+    "score_ci95_bootstrap": [
+      0.3688537089712983,
+      0.49126598896325874
+    ],
+    "mean_return": -163.76189146387654,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.4298822500930292,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "waypoint_missed": 9
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -29.559884803546417,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -14.668519688697577,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 12.4,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 1,
+    "n_episodes": 10,
+    "success_rate": 1.0,
+    "success_ci95_wilson": [
+      0.7224672001371107,
+      0.9999999999999999
+    ],
+    "mean_score": 0.6177862596065776,
+    "score_ci95_bootstrap": [
+      0.595855021761965,
+      0.6394638228879295
+    ],
+    "mean_return": 42.04470012830479,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.6177862596065776,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {}
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -49.690541432506556,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -33.29988928608728,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 12.7,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 2,
+    "n_episodes": 10,
+    "success_rate": 0.8,
+    "success_ci95_wilson": [
+      0.49016247153664183,
+      0.9433178485456247
+    ],
+    "mean_score": 0.6023410383978437,
+    "score_ci95_bootstrap": [
+      0.5830112371916164,
+      0.6214983391210913
+    ],
+    "mean_return": -94.22477478585208,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.6023410383978437,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "waypoint_missed": 2
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -51.51871572190085,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -37.10650690976497,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 13.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 3,
+    "n_episodes": 10,
+    "success_rate": 0.5,
+    "success_ci95_wilson": [
+      0.236593090512564,
+      0.7634069094874361
+    ],
+    "mean_score": 0.5114731538450943,
+    "score_ci95_bootstrap": [
+      0.4525296967861402,
+      0.5596663715168891
+    ],
+    "mean_return": -128.92043935152088,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.5114731538450943,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "waypoint_missed": 5
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -52.565579575256685,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -39.201886188003975,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 13.1,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 4,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.28014677227761187,
+    "score_ci95_bootstrap": [
+      0.22773246103925135,
+      0.33730499034907085
+    ],
+    "mean_return": -135.61950851970067,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.28014677227761187,
+    "safety_violation_rate": 0.1,
+    "mean_violations_per_ep": 0.1,
+    "failure_modes": {
+      "waypoint_missed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "do_nothing",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -56.066122252559126,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "random",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.0,
+    "score_ci95_bootstrap": [
+      0.0,
+      0.0
+    ],
+    "mean_return": -41.17542470483675,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.0,
+    "safety_violation_rate": 1.0,
+    "mean_violations_per_ep": 12.1,
+    "failure_modes": {
+      "crashed": 10
+    }
+  },
+  {
+    "env_id": "QuadHoverEnv",
+    "policy_name": "quad_pid_expert",
+    "uses_privileged_state": false,
+    "split": "ood",
+    "difficulty": 5,
+    "n_episodes": 10,
+    "success_rate": 0.0,
+    "success_ci95_wilson": [
+      0.0,
+      0.2775327998628892
+    ],
+    "mean_score": 0.15854247257521892,
+    "score_ci95_bootstrap": [
+      0.09886486462027405,
+      0.2224691549157854
+    ],
+    "mean_return": -144.73603009815074,
+    "do_nothing_score": 0.0,
+    "delta_over_do_nothing": 0.15854247257521892,
+    "safety_violation_rate": 0.0,
+    "mean_violations_per_ep": 0.0,
+    "failure_modes": {
+      "waypoint_missed": 10
+    }
+  }
+]
