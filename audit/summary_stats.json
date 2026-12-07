@@ -1,0 +1,498 @@
+{
+  "phases": {
+    "phase1": {
+      "tests": 10,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 85.98
+    },
+    "phase10": {
+      "tests": 66,
+      "passed": 66,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 88.88
+    },
+    "phase2": {
+      "tests": 26,
+      "passed": 26,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 93.54
+    },
+    "phase3": {
+      "tests": 33,
+      "passed": 33,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 94.38
+    },
+    "phase4": {
+      "tests": 41,
+      "passed": 41,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 95.44
+    },
+    "phase5": {
+      "tests": 49,
+      "passed": 49,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 96.16
+    },
+    "phase6": {
+      "tests": 52,
+      "passed": 52,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 89.56
+    },
+    "phase7": {
+      "tests": 54,
+      "passed": 54,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 93.73
+    },
+    "phase8": {
+      "tests": 57,
+      "passed": 57,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 92.87
+    },
+    "phase9": {
+      "tests": 66,
+      "passed": 66,
+      "failed": 0,
+      "skipped": 0,
+      "coverage_pct": 88.88
+    }
+  },
+  "validation_500x5": {
+    "total_episodes": 10000,
+    "total_steps": 2475000,
+    "wall_seconds": 205.29,
+    "aggregate_steps_per_sec": 12056.3,
+    "rows": [
+      {
+        "env_id": "ArmPickPlaceEnv",
+        "difficulty": 1,
+        "n_episodes": 500,
+        "success_rate": 1.0,
+        "wilson_ci95": [
+          0.9923756595384479,
+          1.0
+        ],
+        "mean_score": 0.9826391239681291,
+        "std_score": 0.008723792538859201,
+        "mean_violations": 0.0,
+        "total_steps": 90000
+      },
+      {
+        "env_id": "ArmPickPlaceEnv",
+        "difficulty": 2,
+        "n_episodes": 500,
+        "success_rate": 1.0,
+        "wilson_ci95": [
+          0.9923756595384479,
+          1.0
+        ],
+        "mean_score": 0.9800658023282863,
+        "std_score": 0.014176921833838197,
+        "mean_violations": 0.0,
+        "total_steps": 90000
+      },
+      {
+        "env_id": "ArmPickPlaceEnv",
+        "difficulty": 3,
+        "n_episodes": 500,
+        "success_rate": 0.962,
+        "wilson_ci95": [
+          0.9414152274693561,
+          0.9755398819441696
+        ],
+        "mean_score": 0.9433761260960978,
+        "std_score": 0.14592763489361021,
+        "mean_violations": 0.0,
+        "total_steps": 90000
+      },
+      {
+        "env_id": "ArmPickPlaceEnv",
+        "difficulty": 4,
+        "n_episodes": 500,
+        "success_rate": 0.842,
+        "wilson_ci95": [
+          0.8074376489887337,
+          0.8713473021355645
+        ],
+        "mean_score": 0.8402360407516402,
+        "std_score": 0.2847670310169255,
+        "mean_violations": 0.0,
+        "total_steps": 90000
+      },
+      {
+        "env_id": "ArmPickPlaceEnv",
+        "difficulty": 5,
+        "n_episodes": 500,
+        "success_rate": 0.738,
+        "wilson_ci95": [
+          0.6977470833575388,
+          0.7746237305827623
+        ],
+        "mean_score": 0.7549935464847818,
+        "std_score": 0.3445044424239375,
+        "mean_violations": 0.0,
+        "total_steps": 90000
+      },
+      {
+        "env_id": "PegInsertEnv",
+        "difficulty": 1,
+        "n_episodes": 500,
+        "success_rate": 1.0,
+        "wilson_ci95": [
+          0.9923756595384479,
+          1.0
+        ],
+        "mean_score": 0.9863963734096137,
+        "std_score": 0.009007154004906226,
+        "mean_violations": 0.0,
+        "total_steps": 110000
+      },
+      {
+        "env_id": "PegInsertEnv",
+        "difficulty": 2,
+        "n_episodes": 500,
+        "success_rate": 0.888,
+        "wilson_ci95": [
+          0.8573463119959378,
+          0.9127371998058978
+        ],
+        "mean_score": 0.9280400023120713,
+        "std_score": 0.16174888650838576,
+        "mean_violations": 0.0,
+        "total_steps": 110000
+      },
+      {
+        "env_id": "PegInsertEnv",
+        "difficulty": 3,
+        "n_episodes": 500,
+        "success_rate": 0.504,
+        "wilson_ci95": [
+          0.460312154390353,
+          0.5476268508859545
+        ],
+        "mean_score": 0.7643041514528657,
+        "std_score": 0.26162884886306287,
+        "mean_violations": 0.0,
+        "total_steps": 110000
+      },
+      {
+        "env_id": "PegInsertEnv",
+        "difficulty": 4,
+        "n_episodes": 500,
+        "success_rate": 0.174,
+        "wilson_ci95": [
+          0.14328947208106416,
+          0.20968159789986787
+        ],
+        "mean_score": 0.5284296215417208,
+        "std_score": 0.3239013797254605,
+        "mean_violations": 0.002,
+        "total_steps": 110000
+      },
+      {
+        "env_id": "PegInsertEnv",
+        "difficulty": 5,
+        "n_episodes": 500,
+        "success_rate": 0.0,
+        "wilson_ci95": [
+          4.336808689942018e-19,
+          0.007624340461552241
+        ],
+        "mean_score": 0.3002867516231098,
+        "std_score": 0.24464762112795344,
+        "mean_violations": 0.006,
+        "total_steps": 110000
+      },
+      {
+        "env_id": "WalkerEnv",
+        "difficulty": 1,
+        "n_episodes": 500,
+        "success_rate": 1.0,
+        "wilson_ci95": [
+          0.9923756595384479,
+          1.0
+        ],
+        "mean_score": 0.7758353808636502,
+        "std_score": 0.019711194710808556,
+        "mean_violations": 0.0,
+        "total_steps": 125000
+      },
+      {
+        "env_id": "WalkerEnv",
+        "difficulty": 2,
+        "n_episodes": 500,
+        "success_rate": 0.996,
+        "wilson_ci95": [
+          0.9855342847848231,
+          0.9989023694773173
+        ],
+        "mean_score": 0.7021691373824313,
+        "std_score": 0.03928295508985108,
+        "mean_violations": 0.0,
+        "total_steps": 125000
+      },
+      {
+        "env_id": "WalkerEnv",
+        "difficulty": 3,
+        "n_episodes": 500,
+        "success_rate": 0.988,
+        "wilson_ci95": [
+          0.9740696388835527,
+          0.9944890048259724
+        ],
+        "mean_score": 0.6294051400128408,
+        "std_score": 0.05416370836522691,
+        "mean_violations": 0.0,
+        "total_steps": 125000
+      },
+      {
+        "env_id": "WalkerEnv",
+        "difficulty": 4,
+        "n_episodes": 500,
+        "success_rate": 0.918,
+        "wilson_ci95": [
+          0.8906451408426114,
+          0.9389809105315311
+        ],
+        "mean_score": 0.5355383086480038,
+        "std_score": 0.08178407097324254,
+        "mean_violations": 0.002,
+        "total_steps": 125000
+      },
+      {
+        "env_id": "WalkerEnv",
+        "difficulty": 5,
+        "n_episodes": 500,
+        "success_rate": 0.704,
+        "wilson_ci95": [
+          0.6625546643222885,
+          0.742334604769398
+        ],
+        "mean_score": 0.442531672164099,
+        "std_score": 0.10593245891902826,
+        "mean_violations": 0.01,
+        "total_steps": 125000
+      },
+      {
+        "env_id": "QuadHoverEnv",
+        "difficulty": 1,
+        "n_episodes": 500,
+        "success_rate": 1.0,
+        "wilson_ci95": [
+          0.9923756595384479,
+          1.0
+        ],
+        "mean_score": 0.8274369952746459,
+        "std_score": 0.04426059554199861,
+        "mean_violations": 0.0,
+        "total_steps": 170000
+      },
+      {
+        "env_id": "QuadHoverEnv",
+        "difficulty": 2,
+        "n_episodes": 500,
+        "success_rate": 1.0,
+        "wilson_ci95": [
+          0.9923756595384479,
+          1.0
+        ],
+        "mean_score": 0.7597236125450988,
+        "std_score": 0.04597102856617258,
+        "mean_violations": 0.002,
+        "total_steps": 170000
+      },
+      {
+        "env_id": "QuadHoverEnv",
+        "difficulty": 3,
+        "n_episodes": 500,
+        "success_rate": 0.984,
+        "wilson_ci95": [
+          0.9687488914666058,
+          0.9918707469666117
+        ],
+        "mean_score": 0.6895054335939921,
+        "std_score": 0.060291668560222465,
+        "mean_violations": 0.0,
+        "total_steps": 170000
+      },
+      {
+        "env_id": "QuadHoverEnv",
+        "difficulty": 4,
+        "n_episodes": 500,
+        "success_rate": 0.58,
+        "wilson_ci95": [
+          0.5362894568035539,
+          0.6224906487225976
+        ],
+        "mean_score": 0.5569571671825115,
+        "std_score": 0.0890556263260267,
+        "mean_violations": 0.0,
+        "total_steps": 170000
+      },
+      {
+        "env_id": "QuadHoverEnv",
+        "difficulty": 5,
+        "n_episodes": 500,
+        "success_rate": 0.192,
+        "wilson_ci95": [
+          0.15987621859588308,
+          0.22882037512843312
+        ],
+        "mean_score": 0.4658399268541032,
+        "std_score": 0.11776680709478783,
+        "mean_violations": 0.004,
+        "total_steps": 170000
+      }
+    ]
+  },
+  "perf_10k": {
+    "episodes": 10000,
+    "total_steps": 100000,
+    "wall_seconds": 126.98840641599963,
+    "steps_per_second": 787.4734617301309,
+    "step_latency_us_mean": 901.1582069131329,
+    "step_latency_us_p95": 1955.7973018891048,
+    "step_latency_us_p99": 5179.395418999764,
+    "tracemalloc_start_kib": 0.03125,
+    "tracemalloc_end_kib": 3306.078125,
+    "tracemalloc_peak_kib": 3736.9541015625,
+    "rss_start_mib": 76.4375,
+    "rss_end_mib": 76.4375
+  },
+  "random_order_20": {
+    "n_runs": 20,
+    "all_passed": true,
+    "runs": [
+      {
+        "run": 1,
+        "randomly_seed": 8919,
+        "returncode": 0
+      },
+      {
+        "run": 2,
+        "randomly_seed": 16838,
+        "returncode": 0
+      },
+      {
+        "run": 3,
+        "randomly_seed": 24757,
+        "returncode": 0
+      },
+      {
+        "run": 4,
+        "randomly_seed": 32676,
+        "returncode": 0
+      },
+      {
+        "run": 5,
+        "randomly_seed": 40595,
+        "returncode": 0
+      },
+      {
+        "run": 6,
+        "randomly_seed": 48514,
+        "returncode": 0
+      },
+      {
+        "run": 7,
+        "randomly_seed": 56433,
+        "returncode": 0
+      },
+      {
+        "run": 8,
+        "randomly_seed": 64352,
+        "returncode": 0
+      },
+      {
+        "run": 9,
+        "randomly_seed": 72271,
+        "returncode": 0
+      },
+      {
+        "run": 10,
+        "randomly_seed": 80190,
+        "returncode": 0
+      },
+      {
+        "run": 11,
+        "randomly_seed": 88109,
+        "returncode": 0
+      },
+      {
+        "run": 12,
+        "randomly_seed": 96028,
+        "returncode": 0
+      },
+      {
+        "run": 13,
+        "randomly_seed": 103947,
+        "returncode": 0
+      },
+      {
+        "run": 14,
+        "randomly_seed": 111866,
+        "returncode": 0
+      },
+      {
+        "run": 15,
+        "randomly_seed": 119785,
+        "returncode": 0
+      },
+      {
+        "run": 16,
+        "randomly_seed": 127704,
+        "returncode": 0
+      },
+      {
+        "run": 17,
+        "randomly_seed": 135623,
+        "returncode": 0
+      },
+      {
+        "run": 18,
+        "randomly_seed": 143542,
+        "returncode": 0
+      },
+      {
+        "run": 19,
+        "randomly_seed": 151461,
+        "returncode": 0
+      },
+      {
+        "run": 20,
+        "randomly_seed": 159380,
+        "returncode": 0
+      }
+    ]
+  },
+  "mutmut": {
+    "scope": [
+      "classify_peg_state",
+      "PegInsertScorer"
+    ],
+    "total_checked": 261,
+    "killed": 238,
+    "survived": 23,
+    "survived_logic": 0,
+    "survived_cosmetic": 0,
+    "survived_equivalent": 23
+  },
+  "exploit_audit": {
+    "joint_limit_violation": 3,
+    "contact_instability": 2
+  }
+}

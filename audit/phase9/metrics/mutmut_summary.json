@@ -1,0 +1,12 @@
+{
+  "scope": [
+    "classify_peg_state",
+    "PegInsertScorer"
+  ],
+  "total_checked": 261,
+  "killed": 238,
+  "survived": 23,
+  "survived_logic": 0,
+  "survived_cosmetic": 0,
+  "survived_equivalent": 23
+}
