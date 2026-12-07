@@ -1,0 +1,106 @@
+{
+  "n_runs": 20,
+  "all_passed": true,
+  "runs": [
+    {
+      "run": 1,
+      "randomly_seed": 8919,
+      "returncode": 0
+    },
+    {
+      "run": 2,
+      "randomly_seed": 16838,
+      "returncode": 0
+    },
+    {
+      "run": 3,
+      "randomly_seed": 24757,
+      "returncode": 0
+    },
+    {
+      "run": 4,
+      "randomly_seed": 32676,
+      "returncode": 0
+    },
+    {
+      "run": 5,
+      "randomly_seed": 40595,
+      "returncode": 0
+    },
+    {
+      "run": 6,
+      "randomly_seed": 48514,
+      "returncode": 0
+    },
+    {
+      "run": 7,
+      "randomly_seed": 56433,
+      "returncode": 0
+    },
+    {
+      "run": 8,
+      "randomly_seed": 64352,
+      "returncode": 0
+    },
+    {
+      "run": 9,
+      "randomly_seed": 72271,
+      "returncode": 0
+    },
+    {
+      "run": 10,
+      "randomly_seed": 80190,
+      "returncode": 0
+    },
+    {
+      "run": 11,
+      "randomly_seed": 88109,
+      "returncode": 0
+    },
+    {
+      "run": 12,
+      "randomly_seed": 96028,
+      "returncode": 0
+    },
+    {
+      "run": 13,
+      "randomly_seed": 103947,
+      "returncode": 0
+    },
+    {
+      "run": 14,
+      "randomly_seed": 111866,
+      "returncode": 0
+    },
+    {
+      "run": 15,
+      "randomly_seed": 119785,
+      "returncode": 0
+    },
+    {
+      "run": 16,
+      "randomly_seed": 127704,
+      "returncode": 0
+    },
+    {
+      "run": 17,
+      "randomly_seed": 135623,
+      "returncode": 0
+    },
+    {
+      "run": 18,
+      "randomly_seed": 143542,
+      "returncode": 0
+    },
+    {
+      "run": 19,
+      "randomly_seed": 151461,
+      "returncode": 0
+    },
+    {
+      "run": 20,
+      "randomly_seed": 159380,
+      "returncode": 0
+    }
+  ]
+}

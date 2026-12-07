@@ -1,0 +1,14 @@
+{
+  "episodes": 10000,
+  "total_steps": 100000,
+  "wall_seconds": 126.98840641599963,
+  "steps_per_second": 787.4734617301309,
+  "step_latency_us_mean": 901.1582069131329,
+  "step_latency_us_p95": 1955.7973018891048,
+  "step_latency_us_p99": 5179.395418999764,
+  "tracemalloc_start_kib": 0.03125,
+  "tracemalloc_end_kib": 3306.078125,
+  "tracemalloc_peak_kib": 3736.9541015625,
+  "rss_start_mib": 76.4375,
+  "rss_end_mib": 76.4375
+}

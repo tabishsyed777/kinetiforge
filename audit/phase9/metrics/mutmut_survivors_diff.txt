@@ -1,0 +1,530 @@
+Total mutants: 639 Total survived: 85
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_2 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -11,7 +11,7 @@
+-    inside_radial = radial_err <= (clearance + 0.0015)
++    inside_radial = radial_err < (clearance + 0.0015)
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_5 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -13,7 +13,7 @@
+-    if excessive_force_steps > 0 or max_contact_force > force_limit:
++    if excessive_force_steps > 0 and max_contact_force > force_limit:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_7 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -13,7 +13,7 @@
+-    if excessive_force_steps > 0 or max_contact_force > force_limit:
++    if excessive_force_steps > 1 or max_contact_force > force_limit:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_8 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -13,7 +13,7 @@
+-    if excessive_force_steps > 0 or max_contact_force > force_limit:
++    if excessive_force_steps > 0 or max_contact_force >= force_limit:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_14 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -16,7 +16,7 @@
+-    if depth >= depth_threshold and inside_radial and tilt_rad <= 0.12:
++    if depth > depth_threshold and inside_radial and tilt_rad <= 0.12:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_15 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -16,7 +16,7 @@
+-    if depth >= depth_threshold and inside_radial and tilt_rad <= 0.12:
++    if depth >= depth_threshold and inside_radial and tilt_rad < 0.12:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_16 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -16,7 +16,7 @@
+-    if depth >= depth_threshold and inside_radial and tilt_rad <= 0.12:
++    if depth >= depth_threshold and inside_radial and tilt_rad <= 1.12:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_18 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -20,7 +20,7 @@
+-    if depth > 0.004:
++    if depth >= 0.004:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_21 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -21,7 +21,7 @@
+-        if tilt_rad > 0.075 and (max_contact_force > 8.0 or speed < 0.03):
++        if tilt_rad >= 0.075 and (max_contact_force > 8.0 or speed < 0.03):
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_24 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -21,7 +21,7 @@
+-        if tilt_rad > 0.075 and (max_contact_force > 8.0 or speed < 0.03):
++        if tilt_rad > 0.075 and (max_contact_force >= 8.0 or speed < 0.03):
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_25 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -21,7 +21,7 @@
+-        if tilt_rad > 0.075 and (max_contact_force > 8.0 or speed < 0.03):
++        if tilt_rad > 0.075 and (max_contact_force > 9.0 or speed < 0.03):
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_26 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -21,7 +21,7 @@
+-        if tilt_rad > 0.075 and (max_contact_force > 8.0 or speed < 0.03):
++        if tilt_rad > 0.075 and (max_contact_force > 8.0 or speed <= 0.03):
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_27 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -21,7 +21,7 @@
+-        if tilt_rad > 0.075 and (max_contact_force > 8.0 or speed < 0.03):
++        if tilt_rad > 0.075 and (max_contact_force > 8.0 or speed < 1.03):
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_31 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -23,7 +23,7 @@
+-        if max_contact_force > 12.0 or speed < 0.03:
++        if max_contact_force > 12.0 and speed < 0.03:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_32 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -23,7 +23,7 @@
+-        if max_contact_force > 12.0 or speed < 0.03:
++        if max_contact_force >= 12.0 or speed < 0.03:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_33 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -23,7 +23,7 @@
+-        if max_contact_force > 12.0 or speed < 0.03:
++        if max_contact_force > 13.0 or speed < 0.03:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_34 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -23,7 +23,7 @@
+-        if max_contact_force > 12.0 or speed < 0.03:
++        if max_contact_force > 12.0 or speed <= 0.03:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_35 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -23,7 +23,7 @@
+-        if max_contact_force > 12.0 or speed < 0.03:
++        if max_contact_force > 12.0 or speed < 1.03:
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_39 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -25,6 +25,6 @@
+-        return False, "partial_insertion"
++        return True, "partial_insertion"
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_40 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -25,6 +25,6 @@
+-        return False, "partial_insertion"
++        return False, "XXpartial_insertionXX"
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_41 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -25,6 +25,6 @@
+-        return False, "partial_insertion"
++        return False, "PARTIAL_INSERTION"
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_43 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -27,4 +27,4 @@
+-    return False, "missed_hole"
++    return False, "XXmissed_holeXX"
+=== kinetiforge.envs.peg_insert.x_classify_peg_state__mutmut_44 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -27,4 +27,4 @@
+-    return False, "missed_hole"
++    return False, "MISSED_HOLE"
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_1 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,5 +1,5 @@
+-    self._hole_pos = np.zeros(3, dtype=np.float64)
++    self._hole_pos = None
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_3 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,5 +1,5 @@
+-    self._hole_pos = np.zeros(3, dtype=np.float64)
++    self._hole_pos = np.zeros(3, dtype=None)
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_5 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,5 +1,5 @@
+-    self._hole_pos = np.zeros(3, dtype=np.float64)
++    self._hole_pos = np.zeros(3, )
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_6 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,5 +1,5 @@
+-    self._hole_pos = np.zeros(3, dtype=np.float64)
++    self._hole_pos = np.zeros(4, dtype=np.float64)
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_7 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,6 +1,6 @@
+-    self._clearance = 0.005
++    self._clearance = None
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_8 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,6 +1,6 @@
+-    self._clearance = 0.005
++    self._clearance = 1.005
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_9 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,7 +1,7 @@
+-    self._depth_threshold = 0.048
++    self._depth_threshold = None
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_10 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,7 +1,7 @@
+-    self._depth_threshold = 0.048
++    self._depth_threshold = 1.048
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_11 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -2,6 +2,6 @@
+-    self._force_limit = 75.0
++    self._force_limit = None
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_12 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -2,6 +2,6 @@
+-    self._force_limit = 75.0
++    self._force_limit = 76.0
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_13 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -3,5 +3,5 @@
+-    self._max_depth = 0.0
++    self._max_depth = None
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_14 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -3,5 +3,5 @@
+-    self._max_depth = 0.0
++    self._max_depth = 1.0
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_15 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -4,4 +4,4 @@
+-    self._max_force = 0.0
++    self._max_force = None
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁ__init____mutmut_16 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -4,4 +4,4 @@
+-    self._max_force = 0.0
++    self._max_force = 1.0
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁreset__mutmut_3 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,5 +1,5 @@
+-    self._hole_pos = np.asarray(scenario.goal_spec["hole_pos"], dtype=np.float64)
++    self._hole_pos = np.asarray(scenario.goal_spec["hole_pos"], dtype=None)
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁreset__mutmut_5 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -1,5 +1,5 @@
+-    self._hole_pos = np.asarray(scenario.goal_spec["hole_pos"], dtype=np.float64)
++    self._hole_pos = np.asarray(scenario.goal_spec["hole_pos"], )
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁreset__mutmut_21 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -3,5 +3,5 @@
+-    self._max_depth = 0.0
++    self._max_depth = 1.0
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁreset__mutmut_23 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -4,4 +4,4 @@
+-    self._max_force = 0.0
++    self._max_force = 1.0
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_6 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -6,7 +6,7 @@
+-    depth = float(self._hole_pos[2] - tip[2])
++    depth = float(self._hole_pos[2] + tip[2])
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_9 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -7,7 +7,7 @@
+-    self._max_depth = max(self._max_depth, depth)
++    self._max_depth = None
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_14 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -9,6 +9,6 @@
+-        if "peg" in c.geom1 or "peg" in c.geom2:
++        if "peg" in c.geom1 and "peg" in c.geom2:
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_15 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -9,6 +9,6 @@
+-        if "peg" in c.geom1 or "peg" in c.geom2:
++        if "XXpegXX" in c.geom1 or "peg" in c.geom2:
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_16 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -9,6 +9,6 @@
+-        if "peg" in c.geom1 or "peg" in c.geom2:
++        if "PEG" in c.geom1 or "peg" in c.geom2:
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_17 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -9,6 +9,6 @@
+-        if "peg" in c.geom1 or "peg" in c.geom2:
++        if "peg" not in c.geom1 or "peg" in c.geom2:
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_18 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -9,6 +9,6 @@
+-        if "peg" in c.geom1 or "peg" in c.geom2:
++        if "peg" in c.geom1 or "XXpegXX" in c.geom2:
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_19 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -9,6 +9,6 @@
+-        if "peg" in c.geom1 or "peg" in c.geom2:
++        if "peg" in c.geom1 or "PEG" in c.geom2:
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁobserve_step__mutmut_20 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -9,6 +9,6 @@
+-        if "peg" in c.geom1 or "peg" in c.geom2:
++        if "peg" in c.geom1 or "peg" not in c.geom2:
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_32 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -6,7 +6,7 @@
+-    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), -1.0, 1.0))
++    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), None, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_33 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -6,7 +6,7 @@
+-    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), -1.0, 1.0))
++    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), -1.0, None))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_45 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -6,7 +6,7 @@
+-    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), -1.0, 1.0))
++    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), -2.0, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_46 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -6,7 +6,7 @@
+-    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), -1.0, 1.0))
++    cos_tilt = float(np.clip(axis[2] / max(axis_norm, 1e-8), -1.0, 2.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_81 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -25,7 +25,7 @@
+-    depth_frac = float(np.clip(depth / self._depth_threshold, 0.0, 1.0))
++    depth_frac = float(np.clip(depth / self._depth_threshold, None, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_82 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -25,7 +25,7 @@
+-    depth_frac = float(np.clip(depth / self._depth_threshold, 0.0, 1.0))
++    depth_frac = float(np.clip(depth / self._depth_threshold, 0.0, None))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_88 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -25,7 +25,7 @@
+-    depth_frac = float(np.clip(depth / self._depth_threshold, 0.0, 1.0))
++    depth_frac = float(np.clip(depth / self._depth_threshold, 0.0, 2.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_94 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -26,7 +26,7 @@
+-    align_term = float(np.exp(-25.0 * radial_err))
++    align_term = float(np.exp(-26.0 * radial_err))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_103 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -30,7 +30,7 @@
+-        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
++        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), None, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_104 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -30,7 +30,7 @@
+-        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
++        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, None))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_111 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -30,7 +30,7 @@
+-        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
++        score = float(np.clip(1.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_114 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -30,7 +30,7 @@
+-        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
++        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if (success) and False else 0.0), 0.0, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_115 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -30,7 +30,7 @@
+-        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
++        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if (success) or True else 0.0), 0.0, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_116 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -30,7 +30,7 @@
+-        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
++        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (1.15 if success else 0.0), 0.0, 1.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_119 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -30,7 +30,7 @@
+-        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 1.0))
++        score = float(np.clip(0.65 * depth_frac + 0.20 * align_term + (0.15 if success else 0.0), 0.0, 2.0))
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_122 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -35,17 +35,7 @@
+-        metrics={
+-            "final_depth": depth,
+-            "max_depth": self._max_depth,
+-            "radial_error": radial_err,
+-            "tilt_rad": tilt_rad,
+-            "max_contact_force": max_f,
+-            "clearance": self._clearance,
+-            "peg_radius": PEG_RADIUS,
+-            "hole_depth": HOLE_CAVITY_DEPTH,
+-            "peg_length": PEG_LENGTH,
+-        },
++        metrics=None,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_127 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -35,17 +35,6 @@
+-        metrics={
+-            "final_depth": depth,
+-            "max_depth": self._max_depth,
+-            "radial_error": radial_err,
+-            "tilt_rad": tilt_rad,
+-            "max_contact_force": max_f,
+-            "clearance": self._clearance,
+-            "peg_radius": PEG_RADIUS,
+-            "hole_depth": HOLE_CAVITY_DEPTH,
+-            "peg_length": PEG_LENGTH,
+-        },
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_130 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -36,7 +36,7 @@
+-            "final_depth": depth,
++            "XXfinal_depthXX": depth,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_131 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -36,7 +36,7 @@
+-            "final_depth": depth,
++            "FINAL_DEPTH": depth,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_132 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -37,7 +37,7 @@
+-            "max_depth": self._max_depth,
++            "XXmax_depthXX": self._max_depth,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_133 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -37,7 +37,7 @@
+-            "max_depth": self._max_depth,
++            "MAX_DEPTH": self._max_depth,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_134 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -38,7 +38,7 @@
+-            "radial_error": radial_err,
++            "XXradial_errorXX": radial_err,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_135 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -38,7 +38,7 @@
+-            "radial_error": radial_err,
++            "RADIAL_ERROR": radial_err,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_136 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -39,7 +39,7 @@
+-            "tilt_rad": tilt_rad,
++            "XXtilt_radXX": tilt_rad,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_137 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -39,7 +39,7 @@
+-            "tilt_rad": tilt_rad,
++            "TILT_RAD": tilt_rad,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_138 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -40,7 +40,7 @@
+-            "max_contact_force": max_f,
++            "XXmax_contact_forceXX": max_f,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_139 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -40,7 +40,7 @@
+-            "max_contact_force": max_f,
++            "MAX_CONTACT_FORCE": max_f,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_140 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -41,7 +41,7 @@
+-            "clearance": self._clearance,
++            "XXclearanceXX": self._clearance,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_141 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -41,7 +41,7 @@
+-            "clearance": self._clearance,
++            "CLEARANCE": self._clearance,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_142 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -42,7 +42,7 @@
+-            "peg_radius": PEG_RADIUS,
++            "XXpeg_radiusXX": PEG_RADIUS,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_143 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -42,7 +42,7 @@
+-            "peg_radius": PEG_RADIUS,
++            "PEG_RADIUS": PEG_RADIUS,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_144 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -43,7 +43,7 @@
+-            "hole_depth": HOLE_CAVITY_DEPTH,
++            "XXhole_depthXX": HOLE_CAVITY_DEPTH,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_145 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -43,7 +43,7 @@
+-            "hole_depth": HOLE_CAVITY_DEPTH,
++            "HOLE_DEPTH": HOLE_CAVITY_DEPTH,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_146 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -44,7 +44,7 @@
+-            "peg_length": PEG_LENGTH,
++            "XXpeg_lengthXX": PEG_LENGTH,
+=== kinetiforge.envs.peg_insert.xǁPegInsertScorerǁfinalize__mutmut_147 ===
+--- src/kinetiforge/envs/peg_insert.py
++++ src/kinetiforge/envs/peg_insert.py
+@@ -44,7 +44,7 @@
+-            "peg_length": PEG_LENGTH,
++            "PEG_LENGTH": PEG_LENGTH,
