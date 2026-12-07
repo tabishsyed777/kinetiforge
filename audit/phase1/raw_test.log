@@ -1,0 +1,21 @@
+..........                                                               [100%]
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.11.18-final-0 _______________
+
+Name                                 Stmts   Miss  Cover   Missing
+------------------------------------------------------------------
+src/kinetiforge/__init__.py              3      0   100%
+src/kinetiforge/core/__init__.py        10      0   100%
+src/kinetiforge/core/backend.py        212     32    85%   110, 119, 168, 172, 183-192, 196, 200, 204, 289, 293, 305, 316-321, 349, 362-363, 380, 383-384
+src/kinetiforge/core/env.py            202     31    85%   59, 61, 63, 65, 67, 100, 120, 126-127, 131-134, 138-139, 169-181, 201, 223-227, 233, 238, 275-276, 309-311, 317-318, 333
+src/kinetiforge/core/evaluator.py      121      4    97%   40, 57, 59-60
+src/kinetiforge/core/randomizer.py      36      8    78%   50-57
+src/kinetiforge/core/replay.py         145     38    74%   22-30, 63, 98, 153-156, 159-168, 180-192, 195-205, 233, 237, 299
+src/kinetiforge/core/safety.py         124     17    86%   93-102, 120-121, 139, 160, 190-192, 203-205, 219-221
+src/kinetiforge/core/scenario.py        58      7    88%   26, 94, 113, 125, 151-153
+src/kinetiforge/core/scorer.py          17      0   100%
+src/kinetiforge/core/types.py           49      0   100%
+------------------------------------------------------------------
+TOTAL                                  977    137    86%
+Coverage XML written to file /Users/tabzz/.gemini/antigravity/scratch/kinetiforge/audit/phase1/coverage.xml
+10 passed in 1.35s

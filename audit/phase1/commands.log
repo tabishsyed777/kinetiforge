@@ -1,0 +1,4 @@
+timestamp=2026-12-07T11:24:27Z
+ruff check src tests
+mypy src
+pytest -p no:randomly tests/physics tests/core --junitxml=/Users/tabzz/.gemini/antigravity/scratch/kinetiforge/audit/phase1/pytest_junit.xml --cov=kinetiforge --cov-report=xml:/Users/tabzz/.gemini/antigravity/scratch/kinetiforge/audit/phase1/coverage.xml
